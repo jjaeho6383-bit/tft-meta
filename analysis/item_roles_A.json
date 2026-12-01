@@ -1,0 +1,854 @@
+{
+ "DA_18_EmblemBlackthorn": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "검은 가시 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemBlossom": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "개화 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemBrawler": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "싸움꾼 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemCoven": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "악의 여단 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemDefender": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "엄호대 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemElderwood": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "나무정령 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemExecutioner": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "처형자 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemFae": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "요정 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemFloraFatalis": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "치명적인 꽃 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemFloraFatalisAugment": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "치명적인 꽃 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemHunter": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "사냥꾼 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemInferno": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "지옥불 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemInvoker": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "기원자 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemJuggernaut": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "전쟁기계 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemLunar": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "달빛 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemPrimal": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "원시 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemRapidfire": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "속사포 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemSlayer": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "약탈자 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemSpellweaver": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "주문술사 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemSprykin": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "날렵이 상징: 이름에 Emblem"
+ },
+ "DA_18_EmblemVanguard": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "선봉대 상징: 이름에 Emblem"
+ },
+ "DA_AdaptiveHelm": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "적응형 투구: 확정값"
+ },
+ "DA_AdaptiveHelm_Radiant": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 적응형 투구: 찬란한 버전 → 원본 DA_AdaptiveHelm 역할 상속"
+ },
+ "DA_ArchangelsStaff": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "대천사의 지팡이: 확정값"
+ },
+ "DA_ArchangelsStaffRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 대천사의 지팡이: 찬란한 버전 → 원본 DA_ArchangelsStaff 역할 상속"
+ },
+ "DA_Artifact_AegisOfDawn": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "새벽의 방패: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_AegisOfDusk": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "황혼의 방패: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_BlightingJewel": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "역병의 보석: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_Dawncore": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "새벽심장: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_EternalPact": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "영원한 서약: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_Fishbones": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "생선대가리: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_ForbiddenIdol": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "금지된 우상: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_GamblersBlade": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "도박꾼의 칼날: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_GoldCollector": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "황금 징수의 총: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_HellfireHatchet": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "지옥불 손도끼: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_HorizonFocus": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "지평선의 초점: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_Hullcrusher": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "선체분쇄자: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_InfinityForce": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "무한한 삼위일체: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_LichBane": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "리치베인: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_LightshieldCrest": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "라이트실드 문장: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_LudensTempest": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "루덴의 폭풍: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_Manazane": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "마나자네: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_Mittens": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "방한 장갑: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_MogulsMail": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "거물의 갑옷: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_NavoriFlickerblade": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "명멸검: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_RapidFireCannon": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "고속 연사포: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_SeekersArmguard": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "추적자의 팔목 보호대: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_SilvermereDawn": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "은빛 여명: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_StatikkShiv": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "스태틱의 단검: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_TheIndomitable": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "불굴: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_TitanicHydra": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "거대한 히드라: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_VoidGauntlet": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "공허 건틀릿: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_WitsEnd": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "마법사의 최후: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_Artifact_ZhonyasParadox": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "존야의 역설: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_BlastPotion18": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "폭발 물약: 소모성 물약"
+ },
+ "DA_BlastPotion18_Radiant": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 폭발 물약: 소모성 물약"
+ },
+ "DA_Bloodthirster": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "피바라기: 확정값"
+ },
+ "DA_BloodthirsterRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 피바라기: 찬란한 버전 → 원본 DA_Bloodthirster 역할 상속"
+ },
+ "DA_BlueBuff": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "푸른 파수꾼: 확정값"
+ },
+ "DA_BlueBuffRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 푸른 파수꾼: 찬란한 버전 → 원본 DA_BlueBuff 역할 상속"
+ },
+ "DA_BrambleVest": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "덤불 조끼: 확정값"
+ },
+ "DA_BrambleVestRadiant": {
+  "role": "defense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 덤불 조끼: 찬란한 버전 → 원본 DA_BrambleVest 역할 상속"
+ },
+ "DA_Component_BFSword": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "B.F. 대검: 재료(미완성 아이템)"
+ },
+ "DA_Component_ChainVest": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "쇠사슬 조끼: 재료(미완성 아이템)"
+ },
+ "DA_Component_FryingPan": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "프라이팬: 재료(미완성 아이템)"
+ },
+ "DA_Component_GiantsBelt": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "거인의 허리띠: 재료(미완성 아이템)"
+ },
+ "DA_Component_NeedlesslyLargeRod": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "쓸데없이 큰 지팡이: 재료(미완성 아이템)"
+ },
+ "DA_Component_NegatronCloak": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "음전자 망토: 재료(미완성 아이템)"
+ },
+ "DA_Component_RecurveBow": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "곡궁: 재료(미완성 아이템)"
+ },
+ "DA_Component_SparringGloves": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "연습용 장갑: 재료(미완성 아이템)"
+ },
+ "DA_Component_Spatula": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "뒤집개: 재료(미완성 아이템)"
+ },
+ "DA_Component_TearOfTheGoddess": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "여신의 눈물: 재료(미완성 아이템)"
+ },
+ "DA_Crownguard": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "크라운가드: 확정값"
+ },
+ "DA_CrownguardRadiant": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 크라운가드: 찬란한 버전 → 원본 DA_Crownguard 역할 상속"
+ },
+ "DA_Deathblade": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "죽음의 검: 확정값"
+ },
+ "DA_DeathbladeRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 죽음의 검: 찬란한 버전 → 원본 DA_Deathblade 역할 상속"
+ },
+ "DA_DragonsClaw": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "용의 발톱: 확정값"
+ },
+ "DA_DragonsClawRadiant": {
+  "role": "defense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 용의 발톱: 찬란한 버전 → 원본 DA_DragonsClaw 역할 상속"
+ },
+ "DA_EdgeOfNight": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "밤의 끝자락: 확정값"
+ },
+ "DA_EdgeOfNightRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 밤의 끝자락: 찬란한 버전 → 원본 DA_EdgeOfNight 역할 상속"
+ },
+ "DA_Evenshroud": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "저녁갑주: 확정값"
+ },
+ "DA_EvenshroudRadiant": {
+  "role": "defense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 저녁갑주: 찬란한 버전 → 원본 DA_Evenshroud 역할 상속"
+ },
+ "DA_GargoyleStoneplate": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "가고일 돌갑옷: 확정값"
+ },
+ "DA_GargoyleStoneplate_Radiant": {
+  "role": "defense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 가고일 돌갑옷: 찬란한 버전 → 원본 DA_GargoyleStoneplate 역할 상속"
+ },
+ "DA_GiantSlayer": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "거인 학살자: 확정값"
+ },
+ "DA_GiantSlayer_Radiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 거인 학살자: 찬란한 버전 → 원본 DA_GiantSlayer 역할 상속"
+ },
+ "DA_GuinsoosRageblade": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "구인수의 격노검: 확정값"
+ },
+ "DA_GuinsoosRagebladeRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 구인수의 격노검: 찬란한 버전 → 원본 DA_GuinsoosRageblade 역할 상속"
+ },
+ "DA_HandOfJustice": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "정의의 손길: 확정값"
+ },
+ "DA_HandOfJusticeRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 정의의 손길: 찬란한 버전 → 원본 DA_HandOfJustice 역할 상속"
+ },
+ "DA_HealthPotion18": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "체력 물약: 소모성 물약"
+ },
+ "DA_HealthPotion18_Radiant": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 체력 물약: 소모성 물약"
+ },
+ "DA_HextechGunblade": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "마법공학 총검: 확정값"
+ },
+ "DA_HextechGunbladeRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 마법공학 총검: 찬란한 버전 → 원본 DA_HextechGunblade 역할 상속"
+ },
+ "DA_InfinityEdge": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "무한의 대검: 확정값"
+ },
+ "DA_InfinityEdgeRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 무한의 대검: 찬란한 버전 → 원본 DA_InfinityEdge 역할 상속"
+ },
+ "DA_IonicSpark": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "재료 NeedlesslyLargeRod+NegatronCloak: 공격/방어 혼합"
+ },
+ "DA_IonicSparkRadiant": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 이온 충격기: 찬란한 버전 → 원본 DA_IonicSpark 역할 상속"
+ },
+ "DA_Item_Artifact_TalismanOfAscension": {
+  "role": "unknown",
+  "source": "auto",
+  "checked": false,
+  "reason": "승천의 부적: Community Dragon 효과 설명 없음, 조합법 없음"
+ },
+ "DA_JeweledGauntlet": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "보석 건틀릿: 확정값"
+ },
+ "DA_JeweledGauntletRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 보석 건틀릿: 찬란한 버전 → 원본 DA_JeweledGauntlet 역할 상속"
+ },
+ "DA_KrakensFury": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "크라켄의 분노: 확정값"
+ },
+ "DA_KrakensFury_Radiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 크라켄의 분노: 찬란한 버전 → 원본 DA_KrakensFury 역할 상속"
+ },
+ "DA_LastWhisper": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "최후의 속삭임: 확정값"
+ },
+ "DA_LastWhisperRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 최후의 속삭임: 찬란한 버전 → 원본 DA_LastWhisper 역할 상속"
+ },
+ "DA_ManaPotion18": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "마나 물약: 소모성 물약"
+ },
+ "DA_ManaPotion18_Radiant": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 마나 물약: 소모성 물약"
+ },
+ "DA_Morellonomicon": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "모렐로노미콘: 확정값"
+ },
+ "DA_MorellonomiconRadiant": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 모렐로노미콘: 찬란한 버전 → 원본 DA_Morellonomicon 역할 상속"
+ },
+ "DA_NashorsTooth": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "내셔의 이빨: 확정값"
+ },
+ "DA_NashorsToothRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 내셔의 이빨: 찬란한 버전 → 원본 DA_NashorsTooth 역할 상속"
+ },
+ "DA_ProtectorsVow": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "수호자의 맹세: 확정값"
+ },
+ "DA_ProtectorsVowRadiant": {
+  "role": "defense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 수호자의 맹세: 찬란한 버전 → 원본 DA_ProtectorsVow 역할 상속"
+ },
+ "DA_Quicksilver": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "수은: 확정값"
+ },
+ "DA_QuicksilverRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 수은: 찬란한 버전 → 원본 DA_Quicksilver 역할 상속"
+ },
+ "DA_RabadonsDeathcap": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "라바돈의 죽음모자: 확정값"
+ },
+ "DA_RabadonsDeathcap_Radiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 라바돈의 죽음모자: 찬란한 버전 → 원본 DA_RabadonsDeathcap 역할 상속"
+ },
+ "DA_RedBuff": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "붉은 덩굴정령: 확정값"
+ },
+ "DA_RedBuffRadiant": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 붉은 덩굴정령: 찬란한 버전 → 원본 DA_RedBuff 역할 상속"
+ },
+ "DA_SpearOfShojin": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "쇼진의 창: 확정값"
+ },
+ "DA_SpearOfShojinRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 쇼진의 창: 찬란한 버전 → 원본 DA_SpearOfShojin 역할 상속"
+ },
+ "DA_SpiritVisage": {
+  "role": "defense",
+  "source": "auto",
+  "checked": false,
+  "reason": "재료 GiantsBelt+TearOfTheGoddess: 방어 스탯 우세"
+ },
+ "DA_SpiritVisage_Radiant": {
+  "role": "defense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 정령의 형상: 찬란한 버전 → 원본 DA_SpiritVisage 역할 상속"
+ },
+ "DA_SteadfastHeart": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "굳건한 심장: 확정값"
+ },
+ "DA_SteadfastHeartRadiant": {
+  "role": "defense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 굳건한 심장: 찬란한 버전 → 원본 DA_SteadfastHeart 역할 상속"
+ },
+ "DA_SteraksGage": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "스테락의 도전: 확정값"
+ },
+ "DA_SteraksGageRadiant": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 스테락의 도전: 찬란한 버전 → 원본 DA_SteraksGage 역할 상속"
+ },
+ "DA_StrikersFlail": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "재료 GiantsBelt+SparringGloves: 공격/방어 혼합"
+ },
+ "DA_StrikersFlailRadiant": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 타격대의 철퇴: 찬란한 버전 → 원본 DA_StrikersFlail 역할 상속"
+ },
+ "DA_SunfireCape": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "태양불꽃 망토: 확정값"
+ },
+ "DA_SunfireCape_Radiant": {
+  "role": "defense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 태양불꽃 망토: 찬란한 버전 → 원본 DA_SunfireCape 역할 상속"
+ },
+ "DA_TacticiansCape": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "전략가의 망토: 전략가 아이템(배치 인원 증가)"
+ },
+ "DA_TacticiansCrown": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "전략가의 왕관: 전략가 아이템(배치 인원 증가)"
+ },
+ "DA_TacticiansShield": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "전략가의 방패: 전략가 아이템(배치 인원 증가)"
+ },
+ "DA_ThiefsGloves": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "도적의 장갑: 확정값"
+ },
+ "DA_ThiefsGlovesRadiant": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 도적의 장갑: 찬란한 버전 → 원본 DA_ThiefsGloves 역할 상속"
+ },
+ "DA_TitansResolve": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "거인의 결의: 확정값"
+ },
+ "DA_TitansResolve_Radiant": {
+  "role": "utility",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 거인의 결의: 찬란한 버전 → 원본 DA_TitansResolve 역할 상속"
+ },
+ "DA_VoidStaff": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "재료 RecurveBow+TearOfTheGoddess: 공격 스탯 우세"
+ },
+ "DA_VoidStaffRadiant": {
+  "role": "offense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 공허의 지팡이: 찬란한 버전 → 원본 DA_VoidStaff 역할 상속"
+ },
+ "DA_WarmogsArmor": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "워모그의 갑옷: 확정값"
+ },
+ "DA_WarmogsArmorRadiant": {
+  "role": "defense",
+  "source": "auto",
+  "checked": false,
+  "reason": "찬란한 워모그의 갑옷: 찬란한 버전 → 원본 DA_WarmogsArmor 역할 상속"
+ }
+}

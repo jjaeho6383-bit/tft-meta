@@ -1,0 +1,40 @@
+{
+  "current_set": 18,
+  "_current_set_note": "scripts/update.sh 가 수집·export 할 세트. 시즌 19가 열리면 19로만 바꾸면 됨.",
+  "_note": "분류·티어 규칙 확정값 (2026-12-02). 바꾸면 export/tierlist 결과가 달라짐.",
+  "classifier": "D''",
+  "tie_rule": "low",
+  "tie_rule_desc": "메인 캐리 offense 수 동률이면 코스트 낮은 쪽 → 성급 높은 쪽 → slot 앞쪽",
+  "tier_cuts": [
+    [
+      "S",
+      4.24
+    ],
+    [
+      "A",
+      4.47
+    ],
+    [
+      "B",
+      4.74
+    ],
+    [
+      "C",
+      4.95
+    ]
+  ],
+  "tier_rest": "D",
+  "min_games": 30,
+  "detail_metrics": [
+    "five_cost_funnel",
+    "prismatic_rate",
+    "level_dist"
+  ],
+  "detail_metrics_desc": "라벨에 영향 없는 결과 지표. 화면 문구는 '상위권 판의 특징' 같은 서술형만, 추천/지시형 금지.",
+  "core_unit_min_rate": 0.7,
+  "artifact_auto_min_matches": 300,
+  "prismatic_style": 5,
+  "prismatic_style_desc": "traits.style: 0 없음 1 브론즈 2 실버 3 고유 4 골드 5 프리즘 6 히든(일월식) — set 18 데이터 기준",
+  "contest_warn": 0.3,
+  "export_window_days": 3
+}

@@ -1,0 +1,912 @@
+{
+ "DA_18_EmblemBlackthorn": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "검은 가시 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemBlossom": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "개화 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemBrawler": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "싸움꾼 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemCoven": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "악의 여단 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemDefender": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "엄호대 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemElderwood": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "나무정령 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemExecutioner": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "처형자 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemFae": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "요정 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemFloraFatalis": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "치명적인 꽃 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemFloraFatalisAugment": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "치명적인 꽃 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemHunter": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "사냥꾼 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemInferno": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "지옥불 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemInvoker": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "기원자 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemJuggernaut": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "전쟁기계 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemLunar": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "달빛 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemPrimal": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "원시 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemRapidfire": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "속사포 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemSlayer": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "약탈자 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemSpellweaver": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "주문술사 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemSprykin": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "날렵이 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_18_EmblemVanguard": {
+  "role": "emblem",
+  "source": "fixed",
+  "checked": true,
+  "reason": "선봉대 상징: 이름에 Emblem",
+  "inherited_from": 18
+ },
+ "DA_AdaptiveHelm": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "적응형 투구: 확정값",
+  "inherited_from": 18
+ },
+ "DA_AdaptiveHelm_Radiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 적응형 투구: 지표 탱커 2% / 딜러 51% (보유 131)",
+  "inherited_from": 18
+ },
+ "DA_ArchangelsStaff": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "대천사의 지팡이: 확정값",
+  "inherited_from": 18
+ },
+ "DA_ArchangelsStaffRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 대천사의 지팡이: 지표 탱커 0% / 딜러 29% (보유 48)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_AegisOfDawn": {
+  "role": "defense",
+  "source": "researched",
+  "checked": true,
+  "reason": "새벽의 방패: 효과 기반 개별 판단 (AegisOfDawn)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_AegisOfDusk": {
+  "role": "defense",
+  "source": "researched",
+  "checked": true,
+  "reason": "황혼의 방패: 효과 기반 개별 판단 (AegisOfDusk)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_BlightingJewel": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "역병의 보석: 효과 기반 개별 판단 (BlightingJewel)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_Dawncore": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "새벽심장: 효과 기반 개별 판단 (Dawncore)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_EternalPact": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "영원한 서약: 효과 기반 개별 판단 (EternalPact)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_Fishbones": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "생선대가리: 효과 기반 개별 판단 (Fishbones)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_ForbiddenIdol": {
+  "role": "defense",
+  "source": "researched",
+  "checked": true,
+  "reason": "금지된 우상: 효과 기반 개별 판단 (ForbiddenIdol)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_GamblersBlade": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "도박꾼의 칼날: 효과 기반 개별 판단 (GamblersBlade)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_GoldCollector": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "황금 징수의 총: 효과 기반 개별 판단 (GoldCollector)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_HellfireHatchet": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "지옥불 손도끼: 효과 기반 개별 판단 (HellfireHatchet)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_HorizonFocus": {
+  "role": "defense",
+  "source": "researched",
+  "checked": true,
+  "reason": "지평선의 초점: 효과 기반 개별 판단 (HorizonFocus)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_Hullcrusher": {
+  "role": "defense",
+  "source": "researched",
+  "checked": true,
+  "reason": "선체분쇄자: 효과 기반 개별 판단 (Hullcrusher)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_InfinityForce": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "무한한 삼위일체: 효과 기반 개별 판단 (InfinityForce)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_LichBane": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "리치베인: 효과 기반 개별 판단 (LichBane)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_LightshieldCrest": {
+  "role": "defense",
+  "source": "researched",
+  "checked": true,
+  "reason": "라이트실드 문장: 효과 기반 개별 판단 (LightshieldCrest)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_LudensTempest": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "루덴의 폭풍: 효과 기반 개별 판단 (LudensTempest)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_Manazane": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "마나자네: 효과 기반 개별 판단 (Manazane)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_Mittens": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "방한 장갑: 효과 기반 개별 판단 (Mittens)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_MogulsMail": {
+  "role": "defense",
+  "source": "researched",
+  "checked": true,
+  "reason": "거물의 갑옷: 효과 기반 개별 판단 (MogulsMail)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_NavoriFlickerblade": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "명멸검: 효과 기반 개별 판단 (Flickerblade)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_RapidFireCannon": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "고속 연사포: 효과 기반 개별 판단 (RapidFirecannon)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_SeekersArmguard": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "추적자의 팔목 보호대: 효과 기반 개별 판단 (SeekersArmguard)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_SilvermereDawn": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "은빛 여명: 효과 기반 개별 판단 (SilvermereDawn)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_StatikkShiv": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "스태틱의 단검: 효과 기반 개별 판단 (StatikkShiv)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_TheIndomitable": {
+  "role": "defense",
+  "source": "researched",
+  "checked": true,
+  "reason": "불굴: 효과 기반 개별 판단 (TheIndomitable)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_TitanicHydra": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "거대한 히드라: 효과 기반 개별 판단 (TitanicHydra)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_VoidGauntlet": {
+  "role": "defense",
+  "source": "researched",
+  "checked": true,
+  "reason": "공허 건틀릿: 효과 기반 개별 판단 (VoidGauntlet)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_WitsEnd": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "마법사의 최후: 효과 기반 개별 판단 (WitsEnd)",
+  "inherited_from": 18
+ },
+ "DA_Artifact_ZhonyasParadox": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "존야의 역설: 효과 기반 개별 판단 (ZhonyasParadox)",
+  "inherited_from": 18
+ },
+ "DA_Bloodthirster": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "피바라기: 확정값",
+  "inherited_from": 18
+ },
+ "DA_BloodthirsterRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 피바라기: 지표 탱커 0% / 딜러 40% (보유 20)",
+  "inherited_from": 18
+ },
+ "DA_BlueBuff": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "푸른 파수꾼: 확정값",
+  "inherited_from": 18
+ },
+ "DA_BlueBuffRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 푸른 파수꾼: 지표 탱커 0% / 딜러 54% (보유 173)",
+  "inherited_from": 18
+ },
+ "DA_BrambleVest": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "덤불 조끼: 확정값",
+  "inherited_from": 18
+ },
+ "DA_BrambleVestRadiant": {
+  "role": "defense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 덤불 조끼: 지표 탱커 26% / 딜러 0% (보유 27)",
+  "inherited_from": 18
+ },
+ "DA_Component_BFSword": {
+  "role": "utility",
+  "source": "user",
+  "checked": true,
+  "reason": "B.F. 대검: 사용자 확정 (재료/전략가의 왕관 → utility)",
+  "inherited_from": 18
+ },
+ "DA_Component_ChainVest": {
+  "role": "utility",
+  "source": "user",
+  "checked": true,
+  "reason": "쇠사슬 조끼: 사용자 확정 (재료/전략가의 왕관 → utility)",
+  "inherited_from": 18
+ },
+ "DA_Component_FryingPan": {
+  "role": "utility",
+  "source": "user",
+  "checked": true,
+  "reason": "프라이팬: 사용자 확정 (재료/전략가의 왕관 → utility)",
+  "inherited_from": 18
+ },
+ "DA_Component_GiantsBelt": {
+  "role": "utility",
+  "source": "user",
+  "checked": true,
+  "reason": "거인의 허리띠: 사용자 확정 (재료/전략가의 왕관 → utility)",
+  "inherited_from": 18
+ },
+ "DA_Component_NeedlesslyLargeRod": {
+  "role": "utility",
+  "source": "user",
+  "checked": true,
+  "reason": "쓸데없이 큰 지팡이: 사용자 확정 (재료/전략가의 왕관 → utility)",
+  "inherited_from": 18
+ },
+ "DA_Component_NegatronCloak": {
+  "role": "utility",
+  "source": "user",
+  "checked": true,
+  "reason": "음전자 망토: 사용자 확정 (재료/전략가의 왕관 → utility)",
+  "inherited_from": 18
+ },
+ "DA_Component_RecurveBow": {
+  "role": "utility",
+  "source": "user",
+  "checked": true,
+  "reason": "곡궁: 사용자 확정 (재료/전략가의 왕관 → utility)",
+  "inherited_from": 18
+ },
+ "DA_Component_SparringGloves": {
+  "role": "utility",
+  "source": "user",
+  "checked": true,
+  "reason": "연습용 장갑: 사용자 확정 (재료/전략가의 왕관 → utility)",
+  "inherited_from": 18
+ },
+ "DA_Component_Spatula": {
+  "role": "utility",
+  "source": "user",
+  "checked": true,
+  "reason": "뒤집개: 사용자 확정 (재료/전략가의 왕관 → utility)",
+  "inherited_from": 18
+ },
+ "DA_Component_TearOfTheGoddess": {
+  "role": "utility",
+  "source": "user",
+  "checked": true,
+  "reason": "여신의 눈물: 사용자 확정 (재료/전략가의 왕관 → utility)",
+  "inherited_from": 18
+ },
+ "DA_Crownguard": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "크라운가드: 확정값",
+  "inherited_from": 18
+ },
+ "DA_CrownguardRadiant": {
+  "role": "defense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 크라운가드: 지표 탱커 36% / 딜러 0% (보유 22)",
+  "inherited_from": 18
+ },
+ "DA_Deathblade": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "죽음의 검: 확정값",
+  "inherited_from": 18
+ },
+ "DA_DeathbladeRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 죽음의 검: 지표 탱커 0% / 딜러 60% (보유 84)",
+  "inherited_from": 18
+ },
+ "DA_DragonsClaw": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "용의 발톱: 확정값",
+  "inherited_from": 18
+ },
+ "DA_DragonsClawRadiant": {
+  "role": "defense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 용의 발톱: 지표 탱커 39% / 딜러 0% (보유 18)",
+  "inherited_from": 18
+ },
+ "DA_EdgeOfNight": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "밤의 끝자락: 확정값",
+  "inherited_from": 18
+ },
+ "DA_EdgeOfNightRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 밤의 끝자락: 지표 탱커 0% / 딜러 57% (보유 65)",
+  "inherited_from": 18
+ },
+ "DA_Evenshroud": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "저녁갑주: 확정값",
+  "inherited_from": 18
+ },
+ "DA_EvenshroudRadiant": {
+  "role": "defense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 저녁갑주: 지표 탱커 18% / 딜러 0% (보유 17)",
+  "inherited_from": 18
+ },
+ "DA_GargoyleStoneplate": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "가고일 돌갑옷: 확정값",
+  "inherited_from": 18
+ },
+ "DA_GargoyleStoneplate_Radiant": {
+  "role": "defense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 가고일 돌갑옷: 지표 탱커 67% / 딜러 2% (보유 60)",
+  "inherited_from": 18
+ },
+ "DA_GiantSlayer": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "거인 학살자: 확정값",
+  "inherited_from": 18
+ },
+ "DA_GiantSlayer_Radiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 거인 학살자: 지표 탱커 1% / 딜러 56% (보유 122)",
+  "inherited_from": 18
+ },
+ "DA_GuinsoosRageblade": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "구인수의 격노검: 확정값",
+  "inherited_from": 18
+ },
+ "DA_GuinsoosRagebladeRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 구인수의 격노검: 지표 탱커 1% / 딜러 16% (보유 299)",
+  "inherited_from": 18
+ },
+ "DA_HandOfJustice": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "정의의 손길: 확정값",
+  "inherited_from": 18
+ },
+ "DA_HandOfJusticeRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 정의의 손길: 지표 탱커 2% / 딜러 52% (보유 46)",
+  "inherited_from": 18
+ },
+ "DA_HextechGunblade": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "마법공학 총검: 확정값",
+  "inherited_from": 18
+ },
+ "DA_HextechGunbladeRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 마법공학 총검: 지표 탱커 0% / 딜러 41% (보유 64)",
+  "inherited_from": 18
+ },
+ "DA_InfinityEdge": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "무한의 대검: 확정값",
+  "inherited_from": 18
+ },
+ "DA_InfinityEdgeRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 무한의 대검: 지표 탱커 0% / 딜러 22% (보유 88)",
+  "inherited_from": 18
+ },
+ "DA_IonicSpark": {
+  "role": "defense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "이온 충격기: 지표 탱커 30% / 딜러 1% (보유 2217)",
+  "inherited_from": 18
+ },
+ "DA_Item_Artifact_TalismanOfAscension": {
+  "role": "offense",
+  "source": "researched",
+  "checked": true,
+  "reason": "승천의 부적: 효과 기반 개별 판단 (TalismanOfAscension)",
+  "inherited_from": 18
+ },
+ "DA_JeweledGauntlet": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "보석 건틀릿: 확정값",
+  "inherited_from": 18
+ },
+ "DA_KrakensFury": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "크라켄의 분노: 확정값",
+  "inherited_from": 18
+ },
+ "DA_KrakensFury_Radiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 크라켄의 분노: 지표 탱커 0% / 딜러 59% (보유 54)",
+  "inherited_from": 18
+ },
+ "DA_LastWhisper": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "최후의 속삭임: 확정값",
+  "inherited_from": 18
+ },
+ "DA_LastWhisperRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 최후의 속삭임: 지표 탱커 0% / 딜러 64% (보유 39)",
+  "inherited_from": 18
+ },
+ "DA_Morellonomicon": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "모렐로노미콘: 확정값",
+  "inherited_from": 18
+ },
+ "DA_NashorsTooth": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "내셔의 이빨: 확정값",
+  "inherited_from": 18
+ },
+ "DA_NashorsToothRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 내셔의 이빨: 지표 탱커 0% / 딜러 67% (보유 42)",
+  "inherited_from": 18
+ },
+ "DA_ProtectorsVow": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "수호자의 맹세: 확정값",
+  "inherited_from": 18
+ },
+ "DA_ProtectorsVowRadiant": {
+  "role": "defense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 수호자의 맹세: 지표 탱커 42% / 딜러 2% (보유 52)",
+  "inherited_from": 18
+ },
+ "DA_Quicksilver": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "수은: 확정값",
+  "inherited_from": 18
+ },
+ "DA_QuicksilverRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 수은: 지표 탱커 0% / 딜러 38% (보유 56)",
+  "inherited_from": 18
+ },
+ "DA_RabadonsDeathcap": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "라바돈의 죽음모자: 확정값",
+  "inherited_from": 18
+ },
+ "DA_RabadonsDeathcap_Radiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 라바돈의 죽음모자: 지표 탱커 0% / 딜러 41% (보유 136)",
+  "inherited_from": 18
+ },
+ "DA_RedBuff": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "붉은 덩굴정령: 확정값",
+  "inherited_from": 18
+ },
+ "DA_RedBuffRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 붉은 덩굴정령: 지표 탱커 0% / 딜러 41% (보유 51)",
+  "inherited_from": 18
+ },
+ "DA_SpearOfShojin": {
+  "role": "offense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "쇼진의 창: 확정값",
+  "inherited_from": 18
+ },
+ "DA_SpearOfShojinRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 쇼진의 창: 지표 탱커 0% / 딜러 43% (보유 89)",
+  "inherited_from": 18
+ },
+ "DA_SpiritVisage": {
+  "role": "defense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "정령의 형상: 지표 탱커 58% / 딜러 0% (보유 8218)",
+  "inherited_from": 18
+ },
+ "DA_SpiritVisage_Radiant": {
+  "role": "defense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 정령의 형상: 지표 탱커 51% / 딜러 0% (보유 41)",
+  "inherited_from": 18
+ },
+ "DA_SteadfastHeart": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "굳건한 심장: 확정값",
+  "inherited_from": 18
+ },
+ "DA_SteadfastHeartRadiant": {
+  "role": "defense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 굳건한 심장: 지표 탱커 40% / 딜러 0% (보유 25)",
+  "inherited_from": 18
+ },
+ "DA_SteraksGage": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "스테락의 도전: 확정값",
+  "inherited_from": 18
+ },
+ "DA_SteraksGageRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 스테락의 도전: 지표 탱커 4% / 딜러 30% (보유 53)",
+  "inherited_from": 18
+ },
+ "DA_StrikersFlail": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "타격대의 철퇴: 지표 탱커 0% / 딜러 63% (보유 4878)",
+  "inherited_from": 18
+ },
+ "DA_StrikersFlailRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 타격대의 철퇴: 지표 탱커 0% / 딜러 62% (보유 85)",
+  "inherited_from": 18
+ },
+ "DA_SunfireCape": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "태양불꽃 망토: 확정값",
+  "inherited_from": 18
+ },
+ "DA_SunfireCape_Radiant": {
+  "role": "defense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 태양불꽃 망토: 지표 탱커 18% / 딜러 0% (보유 22)",
+  "inherited_from": 18
+ },
+ "DA_TacticiansCrown": {
+  "role": "utility",
+  "source": "user",
+  "checked": true,
+  "reason": "전략가의 왕관: 사용자 확정 (재료/전략가의 왕관 → utility)",
+  "inherited_from": 18
+ },
+ "DA_ThiefsGloves": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "도적의 장갑: 확정값",
+  "inherited_from": 18
+ },
+ "DA_TitansResolve": {
+  "role": "utility",
+  "source": "fixed",
+  "checked": true,
+  "reason": "거인의 결의: 확정값",
+  "inherited_from": 18
+ },
+ "DA_TitansResolve_Radiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 거인의 결의: 지표 탱커 3% / 딜러 32% (보유 34)",
+  "inherited_from": 18
+ },
+ "DA_VoidStaff": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "공허의 지팡이: 지표 탱커 0% / 딜러 16% (보유 6629)",
+  "inherited_from": 18
+ },
+ "DA_VoidStaffRadiant": {
+  "role": "offense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 공허의 지팡이: 지표 탱커 0% / 딜러 31% (보유 48)",
+  "inherited_from": 18
+ },
+ "DA_WarmogsArmor": {
+  "role": "defense",
+  "source": "fixed",
+  "checked": true,
+  "reason": "워모그의 갑옷: 확정값",
+  "inherited_from": 18
+ },
+ "DA_WarmogsArmorRadiant": {
+  "role": "defense",
+  "source": "auto-data",
+  "checked": true,
+  "reason": "찬란한 워모그의 갑옷: 지표 탱커 58% / 딜러 0% (보유 60)",
+  "inherited_from": 18
+ }
+}

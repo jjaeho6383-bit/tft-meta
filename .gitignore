@@ -1,0 +1,23 @@
+# 비밀·원본 데이터 (공개 금지)
+.env
+tft.db*
+*.db
+*.db-wal
+*.db-shm
+/data/
+/logs/
+*.log
+
+# 빌드·캐시
+node_modules/
+site/dist/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 로컬 도구 설정
+.claude/
+
+# 로컬 분석 산출물 (MetaTFT 비교값 등 외부 수치 포함 → 공개 안 함)
+analysis/metatft_*.csv
+analysis/*_report*.md
