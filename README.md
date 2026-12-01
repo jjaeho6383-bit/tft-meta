@@ -17,7 +17,9 @@
 | `collector/` | Riot API 수집기 (rate limit, 재시도, SQLite 저장) |
 | `analysis/` | 덱 분류(D″)·티어 집계·export. 확정 규칙은 `analysis/config.json` |
 | `analysis/item_roles_{세트}.json` | 아이템 역할표 (캐리 판정용) |
-| `site/` | Vite + TypeScript 정적 사이트 (덱 티어표, 덱 상세, `?mode=compact`) |
+| `site/` | Vite + TypeScript 정적 사이트 (조합·챔피언 탭, `?mode=compact`), 다크 테마 |
+| `site/public/fonts` | Pretendard (SIL OFL 1.1) 자체 호스팅 |
+| `site/public/img` | Community Dragon 아이콘 (webp) |
 | `scripts/update.sh` | 맥에서 수집 → export → 변경 시 commit & push |
 | `.github/workflows/pages.yml` | main push 시 사이트 빌드·배포 (API 호출 없음) |
 
@@ -28,7 +30,7 @@
 - 평균 등수 신뢰구간은 경기 단위 클러스터 부트스트랩(1000회) 95%.
 
 ## 로컬 실행
-필요: Python 3.11+ (표준 라이브러리만), Node 20+
+필요: Python 3.11+ (표준 라이브러리만), Node 20+, 아이콘 변환용 `cwebp` (`brew install webp`)
 
 ```bash
 # 1) 테스트 (API 키 불필요)
@@ -40,7 +42,8 @@ security add-generic-password -s riot-api-key -a "$USER" -w
 # 3) 수집 → 집계 → 사이트 데이터
 RIOT_API_KEY="$(security find-generic-password -s riot-api-key -w)" \
   python3 -m collector.crawl --set 18 --minutes 40
-python3 -m analysis.export --set 18
+python3 -m analysis.icons --set 18    # 챔피언·아이템·특성 아이콘 → site/public/img (webp)
+python3 -m analysis.export --set 18   # → site/public/data (comps, champions, champion_builds/...)
 
 # 4) 사이트
 cd site && npm install && npm run dev   # http://localhost:5173 , compact: ?mode=compact

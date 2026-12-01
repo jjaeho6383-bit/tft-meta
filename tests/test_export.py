@@ -54,6 +54,16 @@ class TestInherit(unittest.TestCase):
                          ("offense", "auto-data"))
 
 
+class TestAbility(unittest.TestCase):
+    def test_fill_values_and_missing(self):
+        txt, miss = export.fill_ability("@Dmg@의 피해, @Pct*100@% 증가, @Calc@ 회복<br>끝",
+                                        [{"name": "Dmg", "value": [0, 100, 150, 225]},
+                                         {"name": "Pct", "value": [0, 0.2, 0.2, 0.2]}])
+        self.assertEqual(txt, "100/150/225의 피해, 20% 증가, ? 회복\n끝")
+        self.assertEqual(miss, ["Calc"])
+        self.assertEqual(export.fill_ability("", []), ("", []))
+
+
 class TestExport(unittest.TestCase):
     def test_export_smoke(self):
         with tempfile.TemporaryDirectory() as d:
@@ -77,6 +87,14 @@ class TestExport(unittest.TestCase):
             self.assertIsNone(c["tier"])
             self.assertEqual(c["carry_items"][0]["id"], "DA_InfinityEdge")
             self.assertIn("level_dist", c["metrics"])
+            self.assertEqual(c["board"]["units"][0]["id"], "DA_18_Ahri")
+            self.assertTrue(c["board"]["units"][0]["carry"])
+            self.assertEqual(c["tags"]["style"], "고밸류")
+            champs = json.load(open(os.path.join(out, "champions.json"), encoding="utf-8"))
+            self.assertEqual(champs["DA_18_Ahri"]["games"], 24)
+            b = json.load(open(os.path.join(out, "champion_builds", "DA_18_Ahri.json"), encoding="utf-8"))
+            self.assertEqual(b["builds"][0]["items"], ["DA_InfinityEdge", "DA_InfinityEdge", "DA_JeweledGauntlet"])
+            self.assertEqual(b["builds"][0]["s"]["all"][0], 24)
             self.assertEqual(export.main(["--db", path, "--set", "19", "--out", out]), 1)  # 0판이면 중단
 
 

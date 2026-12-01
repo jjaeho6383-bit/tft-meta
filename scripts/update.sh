@@ -54,7 +54,7 @@ else
 fi
 unset RIOT_API_KEY
 
-step "3/4 집계 export: python3 -m analysis.export --set $SET"
+step "3/4 아이콘·집계 export: python3 -m analysis.export --set $SET"
 if [[ ! -s data/cdragon/ko_kr.json ]]; then
   echo "Community Dragon ko_kr.json 없음 → 내려받기"
   mkdir -p data/cdragon
@@ -62,6 +62,11 @@ if [[ ! -s data/cdragon/ko_kr.json ]]; then
     || fail "Community Dragon 데이터 다운로드 실패"
 fi
 DATA_DIR="site/public/data"
+if [[ $DRY_RUN -eq 1 ]]; then
+  echo "(dry-run) 새 유닛·아이템 아이콘 받기 생략 (python3 -m analysis.icons --set $SET)"
+else
+  python3 -m analysis.icons --set "$SET" || fail "아이콘 받기 실패 (cwebp 필요: brew install webp)"
+fi
 if [[ $DRY_RUN -eq 1 ]]; then
   OUT="$(mktemp -d)"
   python3 -m analysis.export --set "$SET" --out "$OUT" || fail "export 실패 (해당 세트 경기 0판일 수 있음)"
@@ -71,15 +76,21 @@ else
 fi
 
 step "4/4 변경 확인 → commit & push"
-# meta.json 은 생성 시각만 바뀌어도 달라지므로, comps/units/items 가 바뀐 경우만 '변경'으로 봄
+# meta.json 은 생성 시각만 바뀌어도 달라지므로 제외하고, 나머지 data/*.json·img 가 바뀐 경우만 '변경'
 changed=0
-for f in comps units items; do
+while IFS= read -r f; do
+  rel="${f#"$OUT"/}"
+  [[ "$rel" == "meta.json" ]] && continue
   # 마지막 커밋본과 비교 (커밋본이 없으면 pipefail 로 '변경' 처리)
-  if ! git show "HEAD:$DATA_DIR/$f.json" 2>/dev/null | cmp -s "$OUT/$f.json" -; then
-    echo "변경: $f.json"
+  if ! git show "HEAD:$DATA_DIR/$rel" 2>/dev/null | cmp -s "$f" -; then
+    echo "변경: $rel"
     changed=1
   fi
-done
+done < <(find "$OUT" -name '*.json' | sort)
+if [[ -n "$(git status --porcelain -- site/public/img)" ]]; then
+  echo "변경: 새 아이콘"
+  changed=1
+fi
 
 if [[ $changed -eq 0 ]]; then
   echo "공개 데이터 변경 없음 → commit 안 함"
@@ -91,10 +102,10 @@ fi
 
 MSG="data: $(date +%Y-%m-%d)"
 if [[ $DRY_RUN -eq 1 ]]; then
-  echo "(dry-run) git add $DATA_DIR/*.json && git commit -m \"$MSG\" && git push origin main"
+  echo "(dry-run) git add $DATA_DIR site/public/img && git commit -m \"$MSG\" && git push origin main"
   rm -rf "$OUT"
 else
-  git add "$DATA_DIR"/*.json
+  git add -A "$DATA_DIR" site/public/img
   git commit -m "$MSG" || fail "commit 실패"
   git push origin main || fail "push 실패"
   echo "push 완료: $MSG"

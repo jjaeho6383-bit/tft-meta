@@ -36,5 +36,26 @@
   "prismatic_style": 5,
   "prismatic_style_desc": "traits.style: 0 없음 1 브론즈 2 실버 3 고유 4 골드 5 프리즘 6 히든(일월식) — set 18 데이터 기준",
   "contest_warn": 0.3,
-  "export_window_days": 3
+  "export_window_days": 3,
+  "build_tier_cuts": [
+    [
+      "S",
+      -0.4
+    ],
+    [
+      "A",
+      -0.15
+    ],
+    [
+      "B",
+      0.1
+    ],
+    [
+      "C",
+      0.35
+    ]
+  ],
+  "build_tier_desc": "챔피언 빌드/아이템 티어: 등수 변화(빌드 평균 − 챔피언 평균) 기준, 낮을수록 좋음",
+  "build_min_games": 20,
+  "board_trait_min_rate": 0.5
 }
